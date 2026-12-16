@@ -14,5 +14,14 @@ A commodities trading desk already trades copper and crude oil and is onboarding
 - SQLite (DB Browser) and SQL for data validation
 - Jira for user stories, test cases and defects
 
+## How to run it
+1. Open DB Browser for SQLite and create a new database.
+2. In the **Execute SQL** tab, run `sql/01_setup_products_trades.sql`.
+3. The data contains planted defects. SQL checks that find them are added stage by stage.
+
+| Stage | Setup file | Tables |
+| --- | --- | --- |
+| 1. Static data and trade capture | `sql/01_setup_products_trades.sql` | products, product_mappings, trades |
+
 ## Status
 Work in progress.
